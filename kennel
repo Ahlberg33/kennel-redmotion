@@ -1,0 +1,133 @@
+index.html
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REDMOTION Kennel</title>
+
+<style>
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:#f4f4f4;
+}
+
+header{
+background:#7b0f0f;
+color:white;
+padding:40px;
+text-align:center;
+}
+
+nav{
+background:#222;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:80px;
+text-align:center;
+background:#333;
+color:white;
+}
+
+.container{
+padding:40px;
+text-align:center;
+}
+
+.language-switch{
+position:absolute;
+top:20px;
+right:20px;
+}
+
+button{
+padding:10px;
+margin:5px;
+cursor:pointer;
+border:none;
+background:#7b0f0f;
+color:white;
+}
+
+footer{
+background:#222;
+color:white;
+padding:20px;
+text-align:center;
+}
+</style>
+
+<script>
+function setLanguage(lang){
+document.querySelectorAll('[data-lang]').forEach(el=>{
+el.style.display = el.dataset.lang === lang ? 'block' : 'none';
+});
+}
+</script>
+
+</head>
+
+<body onload="setLanguage('sv')">
+
+<div class="language-switch">
+<button onclick="setLanguage('sv')">SV</button>
+<button onclick="setLanguage('en')">EN</button>
+</div>
+
+<header>
+<h1>REDMOTION</h1>
+<p data-lang="sv">Kennel för Irländsk röd setter</p>
+<p data-lang="en">Irish Red Setter Kennel</p>
+</header>
+
+<nav>
+<a href="#">Startsida / Home</a>
+<a href="#">Våra hundar / Our Dogs</a>
+<a href="#">Valpar / Puppies</a>
+<a href="#">Galleri / Gallery</a>
+<a href="#">Kontakt / Contact</a>
+</nav>
+
+<section class="hero">
+<h2 data-lang="sv">Välkommen till REDMOTION</h2>
+<h2 data-lang="en">Welcome to REDMOTION</h2>
+
+<p data-lang="sv">
+Vi föder upp friska, sociala och rastypiska Irländska röda settrar.
+</p>
+
+<p data-lang="en">
+We breed healthy, social and typical Irish Red Setters.
+</p>
+</section>
+
+<section class="container">
+<h2 data-lang="sv">Om oss</h2>
+<h2 data-lang="en">About us</h2>
+
+<p data-lang="sv">
+REDMOTION är en kennel med passion för rasen.
+</p>
+
+<p data-lang="en">
+REDMOTION is a kennel with a passion for the breed.
+</p>
+</section>
+
+<footer>
+<p>© REDMOTION Kennel</p>
+</footer>
+
+</body>
+</html>
